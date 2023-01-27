@@ -1,2 +1,4 @@
-Welcome to the ORMPP wiki!
+**Welcome to the ORMPP wiki!** <br>
 The ORMPP Classes Design chart is:
+![非严格设计](doc/asserts/ormpp_class.svg)
+
